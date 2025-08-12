@@ -1,0 +1,185 @@
+{
+  "posts": [
+    {
+      "user": {
+        "id": 101,
+        "username": "Peace_maker",
+        "profile_pic": "/src/assets/profile_pic_4.jpeg"
+      },
+      "image": "/src/assets/image_2.webp",
+      "caption": "Adventures await 🧭",
+      "likes": 258,
+      "comments": [
+        {
+          "user": "Peace_maker7",
+          "comment": "Incredible shot!"
+        },
+        {
+          "user": "Sweety_07",
+          "comment": "Incredible shot!"
+        }
+      ],
+      "timestamp": "2025-01-02T12:00:00Z",
+      "id": "115e"
+    },
+    {
+      "user": {
+        "id": 102,
+        "username": "Ram_99_ux",
+        "profile_pic": "/src/assets/profile_pic_3.jpeg"
+      },
+      "image": "/src/assets/image_3.jpg",
+      "caption": "Caught in the moment 📸",
+      "likes": 454,
+      "comments": [
+        {
+          "user": "user_9",
+          "comment": "Where is this?"
+        },
+        {
+          "user": "kapil_dev",
+          "comment": "Serene!"
+        }
+      ],
+      "timestamp": "2025-01-03T12:00:00Z",
+      "id": "3db0"
+    },
+    {
+      "user": {
+        "id": 103,
+        "username": "kapil_dev",
+        "profile_pic": "/src/assets/profile_pic_1.jpeg"
+      },
+      "image": "/src/assets/image_4.webp",
+      "caption": "Wanderlust 💫",
+      "likes": 457,
+      "comments": [
+        {
+          "user": "Peace_maker4",
+          "comment": "Cool!"
+        },
+        {
+          "user": "Peace_maker2",
+          "comment": "So beautiful!"
+        }
+      ],
+      "timestamp": "2025-01-04T12:00:00Z",
+      "id": "0d36"
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "username": "prime_xo__",
+    "profile_pic": "/src/assets/profile_pic_1.jpeg"
+  },
+  "suggestions": [
+    {
+      "id": "101",
+      "username": "Peace_maker",
+      "profile_pic": "/src/assets/profile_pic_4.jpeg"
+    },
+    {
+      "id": "102",
+      "username": "Ram_99_ux",
+      "profile_pic": "/src/assets/profile_pic_3.jpeg"
+    },
+    {
+      "id": "103",
+      "username": "kapil_dev",
+      "profile_pic": "/src/assets/profile_pic_1.jpeg"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "Peace_maker",
+        "profile_pic": "/src/assets/profile_pic_4.jpeg"
+      },
+      "image": "/src/assets/s_1.jpeg"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "Sarah_lee",
+        "profile_pic": "/src/assets/profile_pic_3.jpeg"
+      },
+      "image": "/src/assets/s_2.jpeg"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "kapil_dev",
+        "profile_pic": "/src/assets/profile_pic_1.jpeg"
+      },
+      "image": "/src/assets/s_3.jpeg"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "anushka",
+        "profile_pic": "/src/assets/profile_pic_2.jpeg"
+      },
+      "image": "/src/assets/s_4.jpeg"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 105,
+        "username": "arjun_r",
+        "profile_pic": "/src/assets/profile_pic_5.jpeg"
+      },
+      "image": "/src/assets/s_5.jpeg"
+    },
+    {
+      "id": "6",
+      "user": {
+        "id": 106,
+        "username": "devika",
+        "profile_pic": "/src/assets/profile_pic_6.jpeg"
+      },
+      "image": "/src/assets/s_6.jpeg"
+    },
+    {
+      "id": "7",
+      "user": {
+        "id": 107,
+        "username": "iamraja",
+        "profile_pic": "/src/assets/profile_pic_7.jpeg"
+      },
+      "image": "/src/assets/s_7.jpeg"
+    },
+    {
+      "id": "8",
+      "user": {
+        "id": 108,
+        "username": "meera_25",
+        "profile_pic": "/src/assets/profile_pic_8.jpeg"
+      },
+      "image": "/src/assets/s_8.jpeg"
+    },
+    {
+      "id": "9",
+      "user": {
+        "id": 109,
+        "username": "surya_x",
+        "profile_pic": "/src/assets/profile_pic_9.jpeg"
+      },
+      "image": "/src/assets/s_9.jpeg"
+    },
+    {
+      "id": "10",
+      "user": {
+        "id": 110,
+        "username": "vishnu.k",
+        "profile_pic": "/src/assets/profile_pic_10.jpeg"
+      },
+      "image": "/src/assets/s_10.jpeg"
+    }
+  ],
+  "followers": []
+}
